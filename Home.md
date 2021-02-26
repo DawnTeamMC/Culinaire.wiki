@@ -5,6 +5,9 @@
 > An expansion onto the existing foodstuffs in Minecraft with intricate, well-made additions.
 
 ## Features
-* [🥪 Sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Sandwich)
-* [🍵 Tea](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea)
-* [🍅 Other Food](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Other-Food)
+* [🍅 Items](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Items)
+* [🧀 Blocks](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Blocks)
+
+## Tutorials
+* [🥪 Making a sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Making-a-sandwich)
+* [🍵 Brewing tea](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Brewing-tea)
