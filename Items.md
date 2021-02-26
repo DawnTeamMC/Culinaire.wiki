@@ -1,6 +1,6 @@
 # Food
 
-- [![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/sandwich.png) Sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Sandwich)
+- [![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/sandwich.png) Sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/How-to-make-a-sandwich)
 - ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/cheese.png) Cheese
 - ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/lettuce.png) Lettuce
   - Grown from ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/lettuce_seeds.png) Lettuce Seeds
