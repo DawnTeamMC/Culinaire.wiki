@@ -1,8 +1,7 @@
 
 # Food
 
-- ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/sandwich.png) Sandwich
-  - Learn how to make a sandwich [here](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Sandwich).
+- [![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/sandwich.png) Sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Sandwich)
 - ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/cheese.png) Cheese
 - ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/lettuce.png) Lettuce
   - Grown from ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/lettuce_seeds.png) Lettuce Seeds
@@ -21,7 +20,5 @@
 
 - ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/milk_bottle.png) Milk Bottle
   - Obtained from picking up milk from a cauldron.
-- ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/tea_bag.png) Tea Bag
-  - Learn how to make a tea bag [here](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea).
-- ![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/tea_bottle.png) Tea Bottle
-  - Learn how to make a tea bottle [here](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea).
+- [![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/tea_bag.png) Tea Bag](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea)
+- [![](https://raw.githubusercontent.com/DawnTeamMC/CommonExpansionFoodstuffs/master/src/main/resources/assets/ce_foodstuffs/textures/item/tea_bottle.png) Tea Bottle](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea)
