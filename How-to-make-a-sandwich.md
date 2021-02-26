@@ -28,3 +28,9 @@ However, some ingredients are good complements to eachother and can make them re
 | Tomato                 | Cheese         |
 | Tomato                 | Lettuce        |
 | Tomato                 | Cooked Chicken |
+
+# Examples
+
+A sandwich with an apple (4 hungers points), a tomato (3) and a chocolate piece (2) will restore 5 hunger points.<br>The used formula is (4 / 3 + 2 / 3) x 2 + 3 / 3.
+
+A sandwich with rabbit (3), a golden carrot (6) and cheese (4) will restore 4 hunger points.<br>The used formula is 3 / 3 + 6 / 3 + 4 / 3.
