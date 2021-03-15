@@ -18,7 +18,9 @@ In order to brew your tea bag into a bottle of water, follow those steps:
 
 # Ingredients
 
-# Flavors
+The ingredients are defined in the `c:tea_ingredients/FLAVOR/STRENGHT` tags, with `FLAVOR` and `STRENGHT` corresponding to the flavor and strenght of the tea type given by the said ingredient(s).
+
+# Tea Types
 
 | Flavor  | Effect                                                                                    |
 | ------- | ----------------------------------------------------------------------------------------- |
@@ -31,5 +33,3 @@ In order to brew your tea bag into a bottle of water, follow those steps:
 | Gloopy  | Teleports upon consuming                                                                  |
 
 For proper status effects, the strenght of the flavor will multiply the lenght (20s) of the effect by 1 (weak), 2 (normal) or 3 (strong)
-
-# Examples
