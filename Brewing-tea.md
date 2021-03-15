@@ -8,6 +8,14 @@ Tea bags can be crafted with a piece of paper, a piece of string and up to 3 ing
 
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/common_expansion/foodstuffs/screenshots/kettle_brewing.png "Interface of a kettle")
 
+In order to brew your tea bag into a bottle of water, follow those steps:
+1. Craft a kettle.
+2. Pour some water into the kettle by right-clicking the block with a bottle or a bucket of water.
+3. Heat up the kettle by placing a warm block or liquid (magma block, lava, campfire, etc...) right next to it.
+4. Put the tea bag into the kettle.
+5. Wait for the tea bag to infuse with the water.
+6. Right click the kettle with an empty bottle to fill it up with the contained tea.
+
 # Ingredients
 
 # Flavors
