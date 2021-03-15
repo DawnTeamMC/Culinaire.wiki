@@ -5,5 +5,5 @@
 * [🧀 Blocks](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Blocks)
 
 ## Tutorials
-* [🥪 How to make a sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/How-to-make-a-sandwich)
-* [🍵 Brewing tea](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Tea)
+* [🥪 Making a sandwich](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Making-a-sandwich)
+* [🍵 Brewing tea](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki/Brewing-tea)
