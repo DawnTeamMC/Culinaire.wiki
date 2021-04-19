@@ -1,6 +1,6 @@
 # Food
 
-- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/sandwich.png) Sandwich](https://github.com/DawnTeamMC/Culinaire/wiki/How-to-make-a-sandwich)
+- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/sandwich.png) Sandwich](https://github.com/DawnTeamMC/Culinaire/wiki/Making-a-sandwich)
 - ![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/cheese.png) Cheese
 - ![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/lettuce.png) Lettuce
   - Grown from ![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/lettuce_seeds.png) Lettuce Seeds
