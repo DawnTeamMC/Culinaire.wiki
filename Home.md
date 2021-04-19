@@ -1,6 +1,6 @@
-# Welcome to the Common Expansion: Foodstuffs wiki!
+# Welcome to the Culinaire wiki!
 
-![Common Expansion: Foodstuffs](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/common_expansion/foodstuffs/header.png)
+![Culinaire](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/culinaire/header.png)
 
 > An expansion onto the existing foodstuffs in Minecraft with intricate, well-made additions.
 
