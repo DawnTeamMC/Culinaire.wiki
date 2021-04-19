@@ -1,12 +1,12 @@
 # Tea Bag
 
-![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/common_expansion/foodstuffs/screenshots/tea_bag_craft.png "Craft recipe of the tea bag")
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/culinaire/screenshots/tea_bag_craft.png "Craft recipe of the tea bag")
 
 Tea bags can be crafted with a piece of paper, a piece of string and up to 3 ingredients. Using different ingredients will result in different tea types with different flavors and strenghts.
 
 # Kettle
 
-![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/common_expansion/foodstuffs/screenshots/kettle_brewing.png "Interface of a kettle")
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/culinaire/screenshots/kettle_brewing.png "Interface of a kettle")
 
 In order to brew your tea bag into a bottle of water, follow those steps:
 1. Craft a **kettle**.
