@@ -19,5 +19,5 @@
 
 - ![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/milk_bottle.png) Milk Bottle
   - Obtained from picking up milk from a cauldron.
-- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/tea_bag.png) Tea Bag](https://github.com/DawnTeamMC/Culinaire/wiki/Tea)
-- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/tea_bottle.png) Tea Bottle](https://github.com/DawnTeamMC/Culinaire/wiki/Tea)
+- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/tea_bag.png) Tea Bag](https://github.com/DawnTeamMC/Culinaire/wiki/Brewing-tea)
+- [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/master/src/main/resources/assets/culinaire/textures/item/tea_bottle.png) Tea Bottle](https://github.com/DawnTeamMC/Culinaire/wiki/Brewing-tea)
