@@ -1,6 +1,6 @@
 ## Links
-* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ce-foodstuffs)
-* [Modrinth](https://modrinth.com/mod/ce_foodstuffs)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/culinaire)
+* [Modrinth](https://modrinth.com/mod/culinaire)
 
 ## Our other mods
 * [🌳 Promenade](https://github.com/DawnTeamMC/Promenade/wiki)
