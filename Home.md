@@ -7,7 +7,6 @@
 ## Features
 * [🍅 Items](https://github.com/DawnTeamMC/Culinaire/wiki/Items)
 * [🧀 Blocks](https://github.com/DawnTeamMC/Culinaire/wiki/Blocks)
-* [![](https://raw.githubusercontent.com/DawnTeamMC/Culinaire/1.16/src/main/resources/assets/culinaire/textures/mob_effect/fulfillment.png) Effects](https://github.com/DawnTeamMC/Culinaire/wiki/Effects)
 
 ## Tutorials
 * [🥪 Making a sandwich](https://github.com/DawnTeamMC/Culinaire/wiki/Making-a-sandwich)
